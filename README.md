@@ -58,36 +58,38 @@ Emergency Signaling System </br>
 Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
-<img width="1227" height="852" alt="edited_image_1" src="https://github.com/user-attachments/assets/0df998cc-4d21-47b6-b599-80a151a45324" />
 
+<img width="1220" height="852" alt="led_push_button_arunraj" src="https://github.com/user-attachments/assets/1e1e2878-debd-4f87-a044-56cbeb759114" />
 
 ## PROGRAM
 ```
+int led = 7;
+int sw1 = 2;
 
-void setup()
+void setup() 
 {
-  pinMode(9, OUTPUT);
+  pinMode(7,OUTPUT);  
+  pinMode(2,INPUT);
 }
 
-void loop()
+void loop() 
 {
-  digitalWrite(9, HIGH);  // LED ON
-  delay(1000);
-
-  digitalWrite(9, LOW);   // LED OFF
-  delay(1000);
+  digitalWrite(7,HIGH);
+  delay(1500);
+  digitalWrite(7,LOW);
+  delay(1500);
 }
 
 ```
 ## OUTPUT
 
 ## ON
-<img width="1915" height="1051" alt="edited_image_2" src="https://github.com/user-attachments/assets/feb8950e-1443-438f-8e2d-33207ea4fe4d" />
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/369bbc31-28cf-4854-b23f-696432dd5ea9" />
 
 ## OFF
-<img width="1885" height="1011" alt="edited_image_3" src="https://github.com/user-attachments/assets/63eb339d-e009-4388-a73f-11cff7ede885" />
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9373ec7c-7b6e-456f-901e-bff1c345243b" />
 
 ## RESULT
 
