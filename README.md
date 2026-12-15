@@ -1,5 +1,8 @@
 # Led-control-using-Arduino
 
+# NAME: ARUNRAJ .R
+# REG.NO : 212224110006
+
 ## AIM
 To design and implement a system for LED control using an Arduino microcontroller and a push button.
 
